@@ -12,6 +12,7 @@ Key MNIST files:
 - `mnist/ex_mnist_tensor_varpro_regression.py`: t-NN autoencoder trained with VarPro on the final decoder layer.
 - `mnist/plot_loss_curves.py`: loss figures used in the report.
 - `mnist/plot_reconstructions.py`: reconstruction figures used in the appendix.
+- `mnist/setup_mnist.py`: MNIST data loading and preprocessing utilities.
 
 ## Running MNIST Report Experiments
 
